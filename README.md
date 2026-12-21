@@ -125,8 +125,8 @@
 ### المطور
 
 مطور مستقل — **Muhannad Daher** <br>
-منصة GitHub 
-[![GitHub](https://img.shields.io/badge/GitHub-mmuhacker-black?style=for-the-badge&logo=github)](https://github.com/mmuhacker) • المعرّف: `@C5_C3c` • البريد: madarik.ai.info@gmail.com
+منصة 
+[![GitHub](https://img.shields.io/badge/GitHub-mmuhacker-black?&logo=github)](https://github.com/mmuhacker) • المعرّف: `@C5_C3c` • البريد: madarik.ai.info@gmail.com
 
 </div>
 
