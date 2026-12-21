@@ -12,12 +12,18 @@
 
 Copyright (c) 2026 Muhannad Daher (mmuhacker) — Madarik AI (مدارك)
 
-Repository: [![GitHub](https://img.shields.io/badge/GitHub-M--Widget-black?logo=github)](https://github.com/mmuhacker/M-Widget)
+Repository: 
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-M--Widget-black?logo=github)](https://github.com/mmuhacker/M-Widget)
+
+</div>
 
 Permission is hereby granted, free of charge, to any person obtaining a
-copy of this software and associated files, including the source code and
-the compiled APK (the "Software"), to use, copy, and redistribute the
-Software, subject to the following conditions:
+copy of this software and associated files, including the compiled APK
+and the accompanying documentation (the "Software"), to use, copy, and
+redistribute the Software, subject to the following conditions:
 
 **1. Attribution**
 Any copy or redistribution of the Software must retain this license
@@ -35,8 +41,8 @@ any name, in any form.
 **3. Full Copies Only**
 Redistribution is permitted only as a complete, unmodified copy of
 the Software (including this license file). Partial redistribution
-(e.g. extracting or repackaging individual classes, layouts, resources,
-or components) is not permitted.
+(e.g. extracting or repackaging individual resources, graphics, or
+components from the APK) is not permitted.
 
 **4. No Sublicensing or False Ownership**
 You may not sublicense, sell, or represent the Software, in whole or
@@ -74,10 +80,15 @@ Software.
 
 حقوق النشر © 2026 Muhannad Daher (mmuhacker) — مدارك للذكاء الاصطناعي (Madarik AI)
 
-رابط المستودع: [![GitHub](https://img.shields.io/badge/GitHub-M--Widget-black?logo=github)](https://github.com/mmuhacker/M-Widget)
+رابط المستودع: 
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-M--Widget-black?logo=github)](https://github.com/mmuhacker/M-Widget)
+
+</div>
 
 يُسمح لأي شخص يحصل على نسخة من هذا البرنامج والملفات المرفقة به، بما فيها
-الشيفرة المصدرية وملف التثبيت APK ("البرنامج")، باستخدامه ونسخه وإعادة
+ملف التثبيت APK والوثائق المصاحبة له ("البرنامج")، باستخدامه ونسخه وإعادة
 توزيعه مجاناً، وفق الشروط التالية:
 
 **١. ذكر المصدر (إلزامي)**
@@ -94,7 +105,7 @@ Software.
 **٣. النسخ الكاملة فقط**
 يُسمح بإعادة التوزيع فقط كنسخة كاملة وغير معدّلة من البرنامج (متضمنة
 ملف الرخصة هذا). لا يُسمح بإعادة توزيع أجزاء منفصلة منه (مثل استخراج
-أو إعادة تعبئة كلاسات أو تصاميم أو موارد أو مكونات بمفردها).
+موارد أو رسومات أو مكونات من ملف التثبيت وإعادة استخدامها بمفردها).
 
 **٤. منع الترخيص الفرعي أو انتحال الملكية**
 لا يجوز ترخيص البرنامج من الباطن أو بيعه أو ادعاء ملكيته كلياً أو
