@@ -110,6 +110,8 @@
 **Muhannad Daher** — مطوّر مستقل من الأردن
 GitHub: [@mmuhacker](https://github.com/mmuhacker) • المعرّف: `@C5_C3c` • البريد: madarik.ai.info@gmail.com
 
+</div>
+
 ---
 
 ## English
@@ -151,5 +153,3 @@ See [LICENSE](LICENSE) (Madarik Custom License). Please read it before use or re
 
 ### Author
 **Muhannad Daher** — independent developer, Jordan • [@mmuhacker](https://github.com/mmuhacker) • `@C5_C3c`
-
-</div>
