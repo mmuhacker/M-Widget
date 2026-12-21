@@ -126,7 +126,7 @@
 
 مطور مستقل — **Muhannad Daher** <br>
 منصة GitHub 
-![by](https://img.shields.io/badge/mmuhacker-%EF%BA%97%EF%BB%84%EF%BB%AE%EF%BB%B3%EF%BA%AE-blue?&logo=github)] • المعرّف: `@C5_C3c` • البريد: madarik.ai.info@gmail.com
+![by](https://img.shields.io/badge/mmuhacker-%EF%BA%97%EF%BB%84%EF%BB%AE%EF%BB%B3%EF%BA%AE-blue?&logo=github)](https://github.com/mmuhacker) • المعرّف: `@C5_C3c` • البريد: madarik.ai.info@gmail.com
 
 </div>
 
@@ -170,4 +170,4 @@ The app collects no data and sends nothing to any developer-owned server. It onl
 See [LICENSE](LICENSE) (Madarik Custom License). Please read it before use or redistribution.
 
 ### Author
-**Muhannad Daher** — independent developer • [![by](https://img.shields.io/badge/mmuhacker-%EF%BA%97%EF%BB%84%EF%BB%AE%EF%BB%B3%EF%BA%AE-blue?&logo=github)] • `@C5_C3c`
+**Muhannad Daher** — independent developer • [![by](https://img.shields.io/badge/Author-mmuhacker-blue?&logo=github)](https://github.com/mmuhacker) • `@C5_C3c`
