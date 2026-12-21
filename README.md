@@ -92,16 +92,6 @@
 
 ---
 
-### الأذونات
-
-| الإذن | لماذا |
-|---|---|
-| `INTERNET` | جلب عناوين الأخبار من مصادرها |
-| `ACCESS_NETWORK_STATE` | جدولة التحديث عند توفر الإنترنت |
-| `RECEIVE_BOOT_COMPLETED` | استمرار التحديث التلقائي بعد إعادة تشغيل الهاتف |
-
----
-
 ### الخصوصية
 
 لا يجمع التطبيق أي بيانات عنك ولا يرسل شيئًا إلى أي خادم تابع للمطور. يتصل فقط بخلاصات الأخبار العامة (RSS) لجلب العناوين، وتُحفظ الإعدادات وآخر خبر لكل مصدر محليًا على جهازك.
@@ -114,21 +104,6 @@
 - **التحديث التلقائي تقريبي:** أندرويد قد يؤخره لتوفير البطارية، وبعض الأجهزة (Samsung وXiaomi وغيرها) تحتاج استثناء التطبيق من تحسين البطارية ليعمل بانتظام.
 - عند الضغط على خبر تظهر شاشة التطبيق لحظة قصيرة قبل فتح المتصفح، وذلك بسبب قيود أندرويد 14 على قوائم الأدوات.
 - المحتوى المعروض (العناوين) ملك لمصادره الأصلية، والأداة تعرض العنوان ورابط الخبر فقط.
-
----
-
-### هيكل الكود
-
-| الملف | وظيفته |
-|---|---|
-| `NewsWidget` | مزوّد الأداة: الرسم، أزرار التحديث والإعدادات، الجلب |
-| `NewsListService` | القائمة القابلة للتمرير |
-| `NewsFetcher` | جلب الأخبار بالتوازي مع مهلة وروابط احتياطية |
-| `NewsParser` | قراءة RSS وAtom (DOM) مع حماية من XXE |
-| `NewsJob` | التحديث الدوري (JobScheduler) |
-| `NewsStore` | الإعدادات وآخر خبر لكل مصدر |
-| `NewsSources` | المصادر وألوانها وروابطها |
-| `AppScreens` | صفحتا الترحيب والإعدادات |
 
 ---
 
@@ -159,7 +134,7 @@
 - **Five sources:** The Hacker News, Al Jazeera (Tech), Albayan, Asharq, Al Arabiya.
 - **Scrollable list:** full headlines, no clipping; scroll if there are more items than fit.
 - **Two layouts:** compact (default) and normal; resizable.
-- **Madarik look:** gold on dark, switching to light automatically with the system theme.
+- **Mode-responsive:** Automatically switches to light/dark mode based on system Theme.
 - **Arabic / RTL** ready.
 - **Auto-refresh** about every 2 hours (configurable) plus a manual ⟳ button.
 - **Settings page (⚙):** toggle each source, number of items (3/4/5), layout, refresh interval.
