@@ -9,8 +9,6 @@
 
 *An Android home-screen widget that shows the latest tech headlines from five sources, in the Madarik gold-on-dark look.*
 
-  
-[![License](https://img.shields.io/badge/License-No--Derivatives%20Attribution-red)](https://github.com/mmuhacker/M-Widget/blob/main/LICENSE.md)
 [![License](https://img.shields.io/badge/%EF%BA%97%EF%BA%AE%EF%BA%A7%EF%BB%B4%EF%BA%BA%20%EF%BA%A7%EF%BA%8E%D8%B5-%EF%BA%8D%EF%BB%9F%EF%BA%98%EF%BA%AE%EF%BA%A7%EF%BB%B4%EF%BA%BA-8A2BE2?&logo=law)](https://github.com/mmuhacker/M-Widget/blob/main/LICENSE.md)
 [![by](https://img.shields.io/badge/mmuhacker-%EF%BA%97%EF%BB%84%EF%BB%AE%EF%BB%B3%EF%BA%AE-blue?&logo=github)](https://github.com/mmuhacker)
 ![Version](https://img.shields.io/badge/1.0-%EF%BA%8D%EF%BB%B9%EF%BA%BB%EF%BA%AA%EF%BA%8D%EF%BA%AE-blue?&logo=semver)
