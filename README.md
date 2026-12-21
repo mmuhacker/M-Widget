@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ضع هنا أيقونة المشروع: ارفع Madarik_News_Widget_icon_512.png إلى مجلد assets -->
-<!-- <img src="assets/icon.png" width="120" alt="Madarik AI News Widget"> -->
+<img src="assets/icon.png" width="120" alt="Madarik AI News Widget">
 
 # Madarik AI News Widget
 
