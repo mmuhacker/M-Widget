@@ -36,7 +36,7 @@
 
 ### ما هي؟
 
-أداة **Madarik AI News Widget** هي أداة (Widget) صغيرة تضعها على شاشتك الرئيسية، فترى عناوين الأخبار التقنية بنظرة واحدة، وتضغط على أي عنوان لفتح الخبر كاملًا في متصفحك. بُنيت بالكامل على الهاتف باستخدام Sketchware Pro وApktool M، ولا تعتمد على أي مكتبة خارجية.
+أداة **Madarik AI News Widget** هي أداة (Widget) صغيرة تضعها على شاشتك الرئيسية، فترى عناوين الأخبار التقنية بنظرة واحدة، وتضغط على أي عنوان لفتح الخبر كاملًا في متصفحك. ولا تعتمد على أي مكتبة خارجية.
 
 ---
 
@@ -126,7 +126,7 @@
 ## English
 
 ### What is it?
-**Madarik AI News Widget** is a small Android home-screen widget that shows the latest tech headlines at a glance. Tap any headline to open the full story in your browser. It was built entirely on a phone with Sketchware Pro and Apktool M, with no third-party libraries.
+**Madarik AI News Widget** is a small Android home-screen widget that shows the latest tech headlines at a glance. Tap any headline to open the full story in your browser. no third-party libraries.
 
 ---
 ### Features
