@@ -107,7 +107,7 @@
 انظر ملف [LICENSE](LICENSE) (Madarik Custom License). يرجى الاطلاع عليه قبل الاستخدام أو إعادة التوزيع.
 
 ### المطور
-**Muhannad Daher** — مطوّر مستقل من الأردن
+**Muhannad Daher** — مطوّر مستقل
 GitHub: [@mmuhacker](https://github.com/mmuhacker) • المعرّف: `@C5_C3c` • البريد: madarik.ai.info@gmail.com
 
 </div>
@@ -152,4 +152,4 @@ The app collects no data and sends nothing to any developer-owned server. It onl
 See [LICENSE](LICENSE) (Madarik Custom License). Please read it before use or redistribution.
 
 ### Author
-**Muhannad Daher** — independent developer, Jordan • [@mmuhacker](https://github.com/mmuhacker) • `@C5_C3c`
+**Muhannad Daher** — independent developer • [@mmuhacker](https://github.com/mmuhacker) • `@C5_C3c`
