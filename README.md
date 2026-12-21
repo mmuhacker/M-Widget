@@ -20,6 +20,8 @@
 
 ---
 
+<div align="right">
+
 ## العربية
 
 ### ما هي؟
@@ -149,3 +151,5 @@ See [LICENSE](LICENSE) (Madarik Custom License). Please read it before use or re
 
 ### Author
 **Muhannad Daher** — independent developer, Jordan • [@mmuhacker](https://github.com/mmuhacker) • `@C5_C3c`
+
+</div>
