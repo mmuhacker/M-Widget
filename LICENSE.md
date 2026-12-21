@@ -12,7 +12,7 @@
 
 Copyright (c) 2026 Muhannad Daher (mmuhacker) — Madarik AI (مدارك)
 
-Repository: [![GitHub](https://img.shields.io/badge/GitHub-M--Widget-red?logo=github)](https://github.com/mmuhacker/M-Widget)
+Repository: [![GitHub](https://img.shields.io/badge/GitHub-M--Widget-black?logo=github)](https://github.com/mmuhacker/M-Widget)
 
 Permission is hereby granted, free of charge, to any person obtaining a
 copy of this software and associated files, including the source code and
@@ -74,7 +74,7 @@ Software.
 
 حقوق النشر © 2026 Muhannad Daher (mmuhacker) — مدارك للذكاء الاصطناعي (Madarik AI)
 
-رابط المستودع: [![GitHub](https://img.shields.io/badge/GitHub-M--Widget-red?logo=github)](https://github.com/mmuhacker/M-Widget)
+رابط المستودع: [![GitHub](https://img.shields.io/badge/GitHub-M--Widget-black?logo=github)](https://github.com/mmuhacker/M-Widget)
 
 يُسمح لأي شخص يحصل على نسخة من هذا البرنامج والملفات المرفقة به، بما فيها
 الشيفرة المصدرية وملف التثبيت APK ("البرنامج")، باستخدامه ونسخه وإعادة
