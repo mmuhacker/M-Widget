@@ -38,7 +38,7 @@
 - **خمسة مصادر:** The Hacker News، الجزيرة (قسم التقنية)، البيان، الشرق، العربية.
 - **قائمة قابلة للتمرير:** كل عنوان يظهر كاملًا بلا قص، ويمكن التمرير إن زادت الأخبار عن حجم الأداة.
 - **شكلان:** مضغوط (افتراضي) وعادي، وتتغير القياسات بتكبير الأداة أو تصغيرها.
-- **هوية مدارك:** ذهبي على خلفية داكنة، ويتحول إلى الوضع الفاتح تلقائيًا مع إعداد النظام.
+- **متجاوب مع الوضع:** يتحول إلى الوضع الفاتح/الداكن تلقائيًا مع إعداد النظام.
 - **دعم كامل للعربية:** واجهة من اليمين إلى اليسار (RTL).
 - **تحديث تلقائي:** كل ساعتين تقريبًا (يمكن تغييره)، وزر ⟳ للتحديث اليدوي.
 - **صفحة إعدادات (⚙):** تفعيل/إيقاف كل مصدر، عدد الأخبار (3/4/5)، شكل الأداة، فترة التحديث.
@@ -48,7 +48,13 @@
 
 ### التثبيت
 
-1. نزّل ملف `.apk` من صفحة [Releases](../../releases)، أو قم بالتحميل من [الرابط المباشر](https://github.com/mmuhacker/M-Widget/releases/download/v1.0/MadarikWidget.apk)
+1. نزّل ملف `.apk` من صفحة [Releases](../../releases)، أو قم بالتحميل من الرابط المباشر<br>
+<div align="center">
+   
+[![Download](https://img.shields.io/badge/Download-Madarik--Widget-gold?)](https://github.com/mmuhacker/M-Widget/releases/download/v1.0/MadarikWidget.apk)<br>
+
+</div>
+
 2. ثبّته (قد تحتاج السماح بالتثبيت من مصادر غير معروفة).
 3. افتح التطبيق مرة واحدة لتظهر صفحة الترحيب.
 
@@ -150,7 +156,14 @@
 - **Private:** no accounts, tracking or ads.
 
 ### Install
-1. Download the `.apk` from [Releases](../../releases).
+1. Download the `.apk` from [Releases](../../releases). Or download it from the direct link<br>
+
+<div align="center">
+   
+[![Download](https://img.shields.io/badge/Download-Madarik--Widget-gold?)](https://github.com/mmuhacker/M-Widget/releases/download/v1.0/MadarikWidget.apk)<br>
+
+</div>
+
 2. Install it (you may need to allow installs from unknown sources).
 3. Open the app once to see the welcome page, then long-press the home screen → **Widgets** → **Madarik AI News**.
 
