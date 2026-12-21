@@ -23,7 +23,7 @@ Software, subject to the following conditions:
 Any copy or redistribution of the Software must retain this license
 file, the copyright notice above, and must clearly credit the
 original author and this repository as the source
-[![GitHub](https://img.shields.io/badge/GitHub-M--Widget-red?logo=github)](https://github.com/mmuhacker/M-Widget).
+(https://github.com/mmuhacker/M-Widget).
 
 **2. No Modification**
 You may not modify, adapt, translate, obfuscate, reverse-engineer,
@@ -74,7 +74,7 @@ Software.
 
 حقوق النشر © 2026 Muhannad Daher (mmuhacker) — مدارك للذكاء الاصطناعي (Madarik AI)
 
-رابط المستودع: [![GitHub](https://img.shields.io/badge/GitHub-M--Widget-black?logo=github)](https://github.com/mmuhacker/M-Widget)
+رابط المستودع: [![GitHub](https://img.shields.io/badge/GitHub-M--Widget-red?logo=github)](https://github.com/mmuhacker/M-Widget)
 
 يُسمح لأي شخص يحصل على نسخة من هذا البرنامج والملفات المرفقة به، بما فيها
 الشيفرة المصدرية وملف التثبيت APK ("البرنامج")، باستخدامه ونسخه وإعادة
@@ -83,7 +83,7 @@ Software.
 **١. ذكر المصدر (إلزامي)**
 أي نسخة أو إعادة توزيع للبرنامج يجب أن تتضمن ملف الرخصة هذا، وإشعار
 حقوق النشر أعلاه، ويجب أن تنسب العمل بوضوح للمؤلف الأصلي ولرابط
-المستودع [![GitHub](https://img.shields.io/badge/GitHub-M--Widget-black?logo=github)](https://github.com/mmuhacker/M-Widget).
+المستودع(https://github.com/mmuhacker/M-Widget).
 
 **٢. منع التعديل**
 لا يُسمح بتعديل البرنامج أو تطويعه أو ترجمته أو إخفاء شيفرته أو
