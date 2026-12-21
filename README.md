@@ -25,7 +25,7 @@
 
 ---
 
-<div align="right">
+<div dir="rtl">
 
 ## العربية
 
