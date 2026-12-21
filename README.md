@@ -16,7 +16,6 @@
 [![by](https://img.shields.io/badge/mmuhacker-%EF%BA%97%EF%BB%84%EF%BB%AE%EF%BB%B3%EF%BA%AE-blue?logo=github)](https://github.com/mmuhacker)
 ![Version](https://img.shields.io/badge/1.0-%EF%BA%8D%EF%BB%B9%EF%BA%BB%EF%BA%AA%EF%BA%8D%EF%BA%AE-blue?logo=semver)
 ![Android](https://img.shields.io/badge/%EF%BA%84%EF%BB%A7%EF%BA%AA%EF%BA%AE%EF%BB%AE%EF%BB%B3%EF%BA%AA-7.0%2B-3DDC84?logo=android&logoColor=white)
-![Status](https://img.shields.io/badge/%EF%BB%A7%EF%BA%B8%EF%BB%82-%EF%BA%8D%EF%BB%9F%EF%BA%A4%EF%BA%8E%EF%BB%9F%EF%BA%94-blue?logo=statuspal)
 [![Madarik AI](https://img.shields.io/badge/Madarik-Tools-orange)](https://github.com/mmuhacker)
 ![Language](https://img.shields.io/badge/Java-framework%20only-orange)
 ![RTL](https://img.shields.io/badge/RTL-Arabic%20ready-blue)
@@ -56,7 +55,8 @@
 
 ### التثبيت
 
-1. نزّل ملف `.apk` من صفحة [Releases](../../releases)، أو قم بالتحميل من الرابط المباشر<br>
+1. نزّل ملف `.apk` من صفحة [Releases](../../releases)، أو من الرابط المباشر:
+
 <div align="center">
    
 [![Download](https://img.shields.io/badge/Download-Madarik--Widget-gold?)](https://github.com/mmuhacker/M-Widget/releases/download/v1.0/MadarikWidget.apk)<br>
@@ -108,16 +108,21 @@
 
 ### الترخيص
 
-انظر ملف [LICENSE](LICENSE) (Madarik Custom License). يرجى الاطلاع عليه قبل الاستخدام أو إعادة التوزيع.
+انظر ملف [LICENSE.md](LICENSE.md) (Madarik Custom License). يرجى الاطلاع عليه قبل الاستخدام أو إعادة التوزيع.
 
 ---
 
 ### المطور
 
-مطور مستقل — **Muhannad Daher** <br>
-منصة 
-[![GitHub](https://img.shields.io/badge/GitHub-mmuhacker-black?logo=github)](https://github.com/mmuhacker) • المعرّف: `@C5_C3c` • البريد: [![mail](https://img.shields.io/badge/Gmail-Madarik_AI-red?logo=gmail)](mailto:madarik.ai.info@gmail.com)
+مطور مستقل — **Muhannad Daher**
 
+[![GitHub](https://img.shields.io/badge/GitHub-mmuhacker-black?style=flat&logo=github)](https://github.com/mmuhacker) • المعرّف: `@C5_C3c` • 
+
+<div align="center">
+
+[![Mail](https://img.shields.io/badge/Gmail-Madarik_AI-red?style=flat&logo=gmail&logoColor=white)](mailto:madarik.ai.info@gmail.com)
+
+</div>
 </div>
 
 ---
@@ -125,27 +130,29 @@
 ## English
 
 ### What is it?
-**Madarik AI News Widget** is a small Android home-screen widget that shows the latest tech headlines at a glance. Tap any headline to open the full story in your browser. no third-party libraries.
+
+**Madarik AI News Widget** is a small Android home-screen widget that shows the latest tech headlines at a glance. Tap any headline to open the full story in your browser. It uses no third-party libraries.
 
 ---
+
 ### Features
 
 - **Five sources:** The Hacker News, Al Jazeera (Tech), Albayan, Asharq, Al Arabiya.
-- **Scrollable list:** full headlines, no clipping; scroll if there are more items than fit.
-- **Two layouts:** compact (default) and normal; resizable.
-- **Mode-responsive:** Automatically switches to light/dark mode based on system Theme.
-- **Arabic / RTL** ready.
-- **Auto-refresh** about every 2 hours (configurable) plus a manual ⟳ button.
-- **Settings page (⚙):** toggle each source, number of items (3/4/5), layout, refresh interval.
-- **Welcome page** with steps to add the widget.
-- **Keeps the last headline** per source when offline.
-- **Private:** no accounts, tracking or ads.
+- **Scrollable list:** every headline is shown in full with no clipping, and you can scroll when there are more items than fit.
+- **Two layouts:** compact (default) and normal; sizes adapt as you resize the widget.
+- **Theme-aware:** switches between light and dark automatically with the system setting.
+- **Full Arabic support:** right-to-left (RTL) interface.
+- **Auto-refresh:** about every 2 hours (configurable), plus a manual ⟳ button.
+- **Settings page (⚙):** toggle each source, number of items (3/4/5), widget layout, refresh interval.
+- **Welcome page** with steps to add the widget to your home screen.
+- **Keeps the last headline** for each source if the connection fails, so the widget never looks empty.
+- **Light and private:** no accounts, no tracking, no ads.
 
 ---
 
 ### Install
 
-1. Download the `.apk` from [Releases](../../releases). Or download it from the direct link<br>
+1. Download the `.apk` from the [Releases](../../releases) page, or use the direct link:
 
 <div align="center">
    
@@ -154,36 +161,63 @@
 </div>
 
 2. Install it (you may need to allow installs from unknown sources).
-3. Open the app once to see the welcome page, then long-press the home screen → **Widgets** → **Madarik AI News**.
+3. Open the app once to see the welcome page.
 
 ---
 
-### Permissions
+### Add the widget to your home screen
 
-`INTERNET` (fetch headlines), `ACCESS_NETWORK_STATE` (schedule refresh when online), `RECEIVE_BOOT_COMPLETED` (keep refreshing after reboot).
+1. Long-press an empty area of the home screen.
+2. Open the **Widgets** tab.
+3. Find **Madarik AI News** and add it to the screen.
+
+> If the widget looks the wrong size, long-press it and drag its edges to resize. The "normal" layout needs more height than "compact".
+
+---
+
+### Settings
+
+Tap ⚙ in the widget header:
+
+| Option | Values |
+|---|---|
+| Sources | Turn each source on or off (at least one must stay on) |
+| Number of items | 3 / 4 / 5 |
+| Layout | Compact / Normal |
+| Refresh interval | 1 hour / 2 hours / 6 hours / Off |
 
 ---
 
 ### Privacy
 
-The app collects no data and sends nothing to any developer-owned server. It only fetches public RSS feeds; settings and the latest headlines are stored locally on your device.
+The app collects no data and sends nothing to any developer-owned server. It only connects to public news feeds (RSS) to fetch headlines. Settings and the latest headline for each source are stored locally on your device.
 
 ---
 
 ### Known limitations
 
-- The four Arabic sources are fetched through Google News RSS with a site filter and may change or lag.
-- Auto-refresh is approximate; some devices need battery-optimization exemption.
-- Tapping a headline briefly shows the app screen before the browser opens (due to Android 14 restrictions on collection widgets).
-- Headlines belong to their original publishers; the widget only shows the title and a link.
+- **The four Arabic sources** are fetched through Google News RSS with a site filter, so their behavior may change or lag at times.
+- **Auto-refresh is approximate:** Android may delay it to save battery, and some devices (Samsung, Xiaomi and others) need the app excluded from battery optimization to refresh regularly.
+- Tapping a headline briefly shows the app screen before the browser opens, due to Android 14 restrictions on widget lists.
+- Displayed content (headlines) belongs to its original publishers; the widget shows only the title and a link to the story.
 
 ---
 
 ### License
 
-See [LICENSE](LICENSE) (Madarik Custom License). Please read it before use or redistribution.
+See [LICENSE.md](LICENSE.md) (Madarik Custom License). Please read it before use or redistribution.
 
 ---
 
 ### Author
-**Muhannad Daher** — independent developer • [![GitHub](https://img.shields.io/badge/GitHub-mmuhacker-black?logo=github)](https://github.com/mmuhacker) • [![mail](https://img.shields.io/badge/Gmail-Madarik_AI-red?logo=gmail)](mailto:madarik.ai.info@gmail.com) • `@C5_C3c`
+
+Independent developer — **Muhannad Daher**
+
+[![GitHub](https://img.shields.io/badge/GitHub-mmuhacker-black?style=flat&logo=github)](https://github.com/mmuhacker) • Handle: `@C5_C3c` • 
+<div align="center">
+
+[![Mail](https://img.shields.io/badge/Gmail-Madarik_AI-red?style=flat&logo=gmail&logoColor=white)](mailto:madarik.ai.info@gmail.com)
+
+</div>
+
+---
