@@ -1,13 +1,16 @@
 <div align="center">
 
-<!-- ضع هنا أيقونة المشروع: ارفع Madarik_News_Widget_icon_512.png إلى مجلد assets -->
 <img src="assets/icon.png" width="120" alt="Madarik AI News Widget">
+
+---
 
 # Madarik AI News Widget
 
 **أداة شاشة رئيسية لأندرويد تعرض آخر الأخبار التقنية من خمسة مصادر .**
 
 *An Android home-screen widget that shows the latest tech headlines from five sources.*
+
+---
 
 [![License](https://img.shields.io/badge/%EF%BA%97%EF%BA%AE%EF%BA%A7%EF%BB%B4%EF%BA%BA%20%EF%BA%A7%EF%BA%8E%D8%B5-%EF%BA%8D%EF%BB%9F%EF%BA%98%EF%BA%AE%EF%BA%A7%EF%BB%B4%EF%BA%BA-8A2BE2?logo=law)](https://github.com/mmuhacker/M-Widget/blob/main/LICENSE.md)
 [![by](https://img.shields.io/badge/mmuhacker-%EF%BA%97%EF%BB%84%EF%BB%AE%EF%BB%B3%EF%BA%AE-blue?logo=github)](https://github.com/mmuhacker)
@@ -18,6 +21,8 @@
 [![Madarik AI](https://img.shields.io/badge/Madarik-Tools-orange)](https://github.com/mmuhacker)
 ![Language](https://img.shields.io/badge/Java-framework%20only-orange)
 ![RTL](https://img.shields.io/badge/RTL-Arabic%20ready-blue)
+
+---
 
 [العربية](#العربية) • [English](#english)
 
@@ -33,6 +38,8 @@
 
 أداة **Madarik AI News Widget** هي أداة (Widget) صغيرة تضعها على شاشتك الرئيسية، فترى عناوين الأخبار التقنية بنظرة واحدة، وتضغط على أي عنوان لفتح الخبر كاملًا في متصفحك. بُنيت بالكامل على الهاتف باستخدام Sketchware Pro وApktool M، ولا تعتمد على أي مكتبة خارجية.
 
+---
+
 ### المميزات
 
 - **خمسة مصادر:** The Hacker News، الجزيرة (قسم التقنية)، البيان، الشرق، العربية.
@@ -46,6 +53,8 @@
 - **يحتفظ بآخر خبر** لكل مصدر إذا فشل الاتصال، فلا تظهر الأداة فارغة.
 - **خفيفة وخاصة:** لا حسابات ولا تتبع ولا إعلانات.
 
+---
+
 ### التثبيت
 
 1. نزّل ملف `.apk` من صفحة [Releases](../../releases)، أو قم بالتحميل من الرابط المباشر<br>
@@ -58,6 +67,8 @@
 2. ثبّته (قد تحتاج السماح بالتثبيت من مصادر غير معروفة).
 3. افتح التطبيق مرة واحدة لتظهر صفحة الترحيب.
 
+---
+
 ### إضافة الأداة إلى الشاشة الرئيسية
 
 1. اضغط ضغطة مطولة على الشاشة الرئيسية.
@@ -65,6 +76,8 @@
 3. ابحث عن **Madarik AI News** وأضفها إلى الشاشة.
 
 > إذا ظهرت الأداة بحجم غير مناسب، اضغط عليها مطولًا واسحب حوافها لتغيير حجمها. الوضع «عادي» يحتاج ارتفاعًا أكبر من «مضغوط».
+
+---
 
 ### الإعدادات
 
@@ -77,6 +90,8 @@
 | شكل الأداة | مضغوط / عادي |
 | فترة التحديث | ساعة / ساعتان / 6 ساعات / متوقف |
 
+---
+
 ### الأذونات
 
 | الإذن | لماذا |
@@ -85,9 +100,13 @@
 | `ACCESS_NETWORK_STATE` | جدولة التحديث عند توفر الإنترنت |
 | `RECEIVE_BOOT_COMPLETED` | استمرار التحديث التلقائي بعد إعادة تشغيل الهاتف |
 
+---
+
 ### الخصوصية
 
 لا يجمع التطبيق أي بيانات عنك ولا يرسل شيئًا إلى أي خادم تابع للمطور. يتصل فقط بخلاصات الأخبار العامة (RSS) لجلب العناوين، وتُحفظ الإعدادات وآخر خبر لكل مصدر محليًا على جهازك.
+
+---
 
 ### ملاحظات وقيود معروفة
 
@@ -96,20 +115,7 @@
 - عند الضغط على خبر تظهر شاشة التطبيق لحظة قصيرة قبل فتح المتصفح، وذلك بسبب قيود أندرويد 14 على قوائم الأدوات.
 - المحتوى المعروض (العناوين) ملك لمصادره الأصلية، والأداة تعرض العنوان ورابط الخبر فقط.
 
-### البناء من المصدر
-
-المشروع مبني على الهاتف دون كمبيوتر:
-1. **Sketchware Pro:** مشروع بحزمة `com.madarik.ai.news`، تُضاف ملفات Java في Java Manager داخل `com/madarik/ai/news/`، مع تفعيل الأذونات الثلاثة، وفي `onCreate` داخل `MainActivity`:
-   ```java
-   try {
-       com.madarik.ai.news.AppScreens.show(MainActivity.this);
-       com.madarik.ai.news.NewsJob.ensureScheduled(MainActivity.this);
-   } catch (Exception e) {
-   }
-   ```
-2. **Apktool M:** يُفك الـ APK الناتج، وتُضاف ملفات `res` (layout وdrawable وvalues-night وxml) والأيقونة، ويُعدَّل `AndroidManifest.xml` لإضافة الـ receiver والخدمتين (`NewsJob` و`NewsListService`) و`android:supportsRtl="true"`، ثم Build والتوقيع (V1+V2).
-
-> كل بناء جديد في Sketchware يمسح تعديلات Apktool M، فأعد نسخ الموارد والـ Manifest بعده.
+---
 
 ### هيكل الكود
 
@@ -124,9 +130,13 @@
 | `NewsSources` | المصادر وألوانها وروابطها |
 | `AppScreens` | صفحتا الترحيب والإعدادات |
 
+---
+
 ### الترخيص
 
 انظر ملف [LICENSE](LICENSE) (Madarik Custom License). يرجى الاطلاع عليه قبل الاستخدام أو إعادة التوزيع.
+
+---
 
 ### المطور
 
@@ -143,7 +153,9 @@
 ### What is it?
 **Madarik AI News Widget** is a small Android home-screen widget that shows the latest tech headlines at a glance. Tap any headline to open the full story in your browser. It was built entirely on a phone with Sketchware Pro and Apktool M, with no third-party libraries.
 
+---
 ### Features
+
 - **Five sources:** The Hacker News, Al Jazeera (Tech), Albayan, Asharq, Al Arabiya.
 - **Scrollable list:** full headlines, no clipping; scroll if there are more items than fit.
 - **Two layouts:** compact (default) and normal; resizable.
@@ -155,7 +167,10 @@
 - **Keeps the last headline** per source when offline.
 - **Private:** no accounts, tracking or ads.
 
+---
+
 ### Install
+
 1. Download the `.apk` from [Releases](../../releases). Or download it from the direct link<br>
 
 <div align="center">
@@ -167,20 +182,34 @@
 2. Install it (you may need to allow installs from unknown sources).
 3. Open the app once to see the welcome page, then long-press the home screen → **Widgets** → **Madarik AI News**.
 
+---
+
 ### Permissions
+
 `INTERNET` (fetch headlines), `ACCESS_NETWORK_STATE` (schedule refresh when online), `RECEIVE_BOOT_COMPLETED` (keep refreshing after reboot).
 
+---
+
 ### Privacy
+
 The app collects no data and sends nothing to any developer-owned server. It only fetches public RSS feeds; settings and the latest headlines are stored locally on your device.
 
+---
+
 ### Known limitations
+
 - The four Arabic sources are fetched through Google News RSS with a site filter and may change or lag.
 - Auto-refresh is approximate; some devices need battery-optimization exemption.
 - Tapping a headline briefly shows the app screen before the browser opens (due to Android 14 restrictions on collection widgets).
 - Headlines belong to their original publishers; the widget only shows the title and a link.
 
+---
+
 ### License
+
 See [LICENSE](LICENSE) (Madarik Custom License). Please read it before use or redistribution.
+
+---
 
 ### Author
 **Muhannad Daher** — independent developer • [![GitHub](https://img.shields.io/badge/GitHub-mmuhacker-black?logo=github)](https://github.com/mmuhacker) • [![mail](https://img.shields.io/badge/Gmail-Madarik_AI-red?logo=gmail)](mailto:madarik.ai.info@gmail.com) • `@C5_C3c`
