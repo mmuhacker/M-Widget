@@ -40,13 +40,13 @@
 
 ### المميزات
 
-- **ثمانية مصادر:** The Hacker News، الجزيرة (قسم التقنية)، البيان، الشرق، العربية، AITnews، Unlimit News، أراجيك.
+- **ثمانية مصادر:** The Hacker News، الجزيرة (قسم التقنية)، البيان، الشرق، العربية، AITnews، Unlimit Tech، أراجيك.
 - **قائمة قابلة للتمرير:** كل عنوان يظهر كاملًا بلا قص، ويمكن التمرير إن زادت الأخبار عن حجم الأداة.
 - **شكلان:** مضغوط (افتراضي) وعادي، وتتغير القياسات بتكبير الأداة أو تصغيرها.
 - **متجاوب مع الوضع:** يتحول إلى الوضع الفاتح/الداكن تلقائيًا مع إعداد النظام.
 - **دعم كامل للعربية:** واجهة من اليمين إلى اليسار (RTL).
 - **تحديث تلقائي:** كل ساعتين تقريبًا (يمكن تغييره)، وزر ⟳ للتحديث اليدوي.
-- **صفحة إعدادات (⚙):** تفعيل/إيقاف كل مصدر، عدد الأخبار (3/4/5/6/7/8)، شكل الأداة، فترة التحديث.
+- **صفحة إعدادات (⚙):** تفعيل/إيقاف كل مصدر، عدد الأخبار (من 3 إلى 8)، شكل الأداة، فترة التحديث.
 - **صفحة ترحيب** بخطوات الإضافة إلى الشاشة الرئيسية.
 - **يحتفظ بآخر خبر** لكل مصدر إذا فشل الاتصال، فلا تظهر الأداة فارغة.
 - **خفيفة وخاصة:** لا حسابات ولا تتبع ولا إعلانات.
@@ -85,7 +85,7 @@
 | الخيار | القيم |
 |---|---|
 | المصادر | تفعيل/إيقاف كل مصدر (يجب إبقاء مصدر واحد على الأقل) |
-| عدد الأخبار | 3 / 4 / 5 / 6 / 7/ 8 |
+| عدد الأخبار | من 3 إلى 8 |
 | شكل الأداة | مضغوط / عادي |
 | فترة التحديث | ساعة / ساعتان / 6 ساعات / متوقف |
 
@@ -99,8 +99,7 @@
 
 ### ملاحظات وقيود معروفة
 
-- **المصادر العربية الثلاثة الأولى** تُجلب عبر Google News RSS بفلترة الموقع، وقد يتغير سلوكها أو تتأخر أحيانًا.
-- **المصادر العربية الأربعة الأخيرة** تجلب عبر روابط خاصة بها مع روابط إحتياطية عبر Google News RSS.
+- **مصادر الجزيرة والبيان والشرق** تُجلب عبر Google News RSS بفلترة الموقع، وقد يتغير سلوكها أو تتأخر أحيانًا. وبعض المصادر الأخرى لها رابط احتياطي عبر Google News إن تعذّر الرابط المباشر.
 - **التحديث التلقائي تقريبي:** أندرويد قد يؤخره لتوفير البطارية، وبعض الأجهزة (Samsung وXiaomi وغيرها) تحتاج استثناء التطبيق من تحسين البطارية ليعمل بانتظام.
 - عند الضغط على خبر تظهر شاشة التطبيق لحظة قصيرة قبل فتح المتصفح، وذلك بسبب قيود أندرويد 14 على قوائم الأدوات.
 - المحتوى المعروض (العناوين) ملك لمصادره الأصلية، والأداة تعرض العنوان ورابط الخبر فقط.
@@ -138,13 +137,13 @@
 
 ### Features
 
-- **Five sources:** The Hacker News, Al Jazeera (Tech), Albayan, Asharq, Al Arabiya.
+- **Eight sources:** The Hacker News, Al Jazeera (Tech), Albayan, Asharq, Al Arabiya, AITnews, Unlimit Tech, ARageek.
 - **Scrollable list:** every headline is shown in full with no clipping, and you can scroll when there are more items than fit.
 - **Two layouts:** compact (default) and normal; sizes adapt as you resize the widget.
 - **Theme-aware:** switches between light and dark automatically with the system setting.
 - **Full Arabic support:** right-to-left (RTL) interface.
 - **Auto-refresh:** about every 2 hours (configurable), plus a manual ⟳ button.
-- **Settings page (⚙):** toggle each source, number of items (3/4/5), widget layout, refresh interval.
+- **Settings page (⚙):** toggle each source, number of items (3 to 8), widget layout, refresh interval.
 - **Welcome page** with steps to add the widget to your home screen.
 - **Keeps the last headline** for each source if the connection fails, so the widget never looks empty.
 - **Light and private:** no accounts, no tracking, no ads.
@@ -183,7 +182,7 @@ Tap ⚙ in the widget header:
 | Option | Values |
 |---|---|
 | Sources | Turn each source on or off (at least one must stay on) |
-| Number of items | 3 / 4 / 5 |
+| Number of items | 3 to 8 |
 | Layout | Compact / Normal |
 | Refresh interval | 1 hour / 2 hours / 6 hours / Off |
 
@@ -197,7 +196,7 @@ The app collects no data and sends nothing to any developer-owned server. It onl
 
 ### Known limitations
 
-- **The four Arabic sources** are fetched through Google News RSS with a site filter, so their behavior may change or lag at times.
+- **Al Jazeera, Albayan and Asharq** are fetched through Google News RSS with a site filter, so their behavior may change or lag at times. Some other sources fall back to Google News if their direct feed is unavailable.
 - **Auto-refresh is approximate:** Android may delay it to save battery, and some devices (Samsung, Xiaomi and others) need the app excluded from battery optimization to refresh regularly.
 - Tapping a headline briefly shows the app screen before the browser opens, due to Android 14 restrictions on widget lists.
 - Displayed content (headlines) belongs to its original publishers; the widget shows only the title and a link to the story.
