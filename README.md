@@ -59,7 +59,7 @@
 
 <div align="center">
    
-[![Download](https://img.shields.io/badge/Download-Madarik--Widget-gold?)](https://github.com/mmuhacker/M-Widget/releases/download/v1.0/MadarikWidget.apk)<br>
+[![Download](https://img.shields.io/badge/Download-Madarik--Widget-gold?)](https://github.com/mmuhacker/M-Widget/releases/latest/download/MadarikWidget.apk)<br>
 
 </div>
 
@@ -156,7 +156,7 @@
 
 <div align="center">
    
-[![Download](https://img.shields.io/badge/Download-Madarik--Widget-gold?)](https://github.com/mmuhacker/M-Widget/releases/download/v1.0/MadarikWidget.apk)<br>
+[![Download](https://img.shields.io/badge/Download-Madarik--Widget-gold?)](https://github.com/mmuhacker/M-Widget/releases/latest/download/MadarikWidget.apk)<br>
 
 </div>
 
