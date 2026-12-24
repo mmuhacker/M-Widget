@@ -61,7 +61,7 @@
    
 <a href="https://github.com/mmuhacker/M-Widget/releases/latest/download/MadarikWidget.apk">
   <img src="assets/download-3d.png" alt="Download" height="40">
-</a>()<br>
+</a><br>
 
 </div>
 
