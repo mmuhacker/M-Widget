@@ -59,7 +59,9 @@
 
 <div align="center">
    
-[![Download](https://img.shields.io/badge/Download-Madarik--Widget-gold?)](https://github.com/mmuhacker/M-Widget/releases/latest/download/MadarikWidget.apk)<br>
+<a href="https://github.com/mmuhacker/M-Widget/releases/latest/download/MadarikWidget.apk">
+  <img src="assets/download-3d.png" alt="Download" height="40">
+</a>()<br>
 
 </div>
 
@@ -222,11 +224,15 @@ See [LICENSE.md](LICENSE.md) (Madarik Custom License). Please read it before use
 
 Independent developer — **Muhannad Daher**
 
-[![GitHub](https://img.shields.io/badge/GitHub-mmuhacker-black?style=flat&logo=github)](https://github.com/mmuhacker)<br>
-<a href="https://wa.me/966538893002">
-  <img src="https://img.shields.io/badge/WhatsApp-@C5_C3c-25D366?style=flat&logo=whatsapp&logoColor=white" alt="WhatsApp">
+<a href="https://github.com/mmuhacker">
+  <img src="assets/github-3d.png" alt="GitHub" height="40">
 </a><br>
-[![Mail](https://img.shields.io/badge/Gmail-Madarik_AI-red?style=flat&logo=gmail&logoColor=white)](mailto:madarik.ai.info@gmail.com)
+<a href="https://wa.me/966538893002">
+  <img src="assets/whatsapp-3d.png" alt="WhatsApp" height="40">
+</a><br>
+<a href="mailto:madarik.ai.info@gmail.com">
+  <img src="assets/gmail-3d.png" alt="Gmail" height="40">
+</a>
 
 </div>
 
